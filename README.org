@@ -13,7 +13,7 @@
     <a href="https://mbujosab.github.io/nacal-Jupyter-Notebooks/" aria-current="page">Notebooks</a>
     <a href="https://mbujosab.github.io/VideosMates2/">Vídeos</a>
     <a href="https://mbujosab.github.io/nacallib/">NAcAL</a>
-    <a href="https://github.com/mbujosab/nacal-latex-package">Paquete de LaTeX</a>
+    <a href="https://mbujosab.github.io/nacal-latex-package/">Paquete de LaTeX</a>
     <a href="https://mbujosab.github.io/">Marcos Bujosa</a>
   </div>
 </nav>
@@ -28,10 +28,16 @@ Los enlaces de las tablas abren cada Notebook en el navegador con MyBinder. No h
 Para probar código del libro o de las transparencias hay un [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/CuadernoEnBlanco.ipynb][cuaderno en blanco]]. Tiene al final un recordatorio de las órdenes más frecuentes.
 
 * Lecciones revisadas
+:PROPERTIES:
+:CUSTOM_ID: revisadas
+:END:
 
 Estos Notebooks están revisados con el libro, los vídeos y el material de clase.
 
 ** Lección 1. Vectores y matrices (notación y operaciones)
+:PROPERTIES:
+:CUSTOM_ID: leccion-1
+:END:
 
 #+ATTR_HTML: :class guia
 | Secciones del libro | Vídeos | Notebook |
@@ -44,6 +50,9 @@ Estos Notebooks están revisados con el libro, los vídeos y el material de clas
 Cuando termine los Notebooks de la lección, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P01-MatematicasII-print.pdf#ProblemasLeccion1][problemas de la Lección 1]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 ** Lección 2. Combinaciones lineales
+:PROPERTIES:
+:CUSTOM_ID: leccion-2
+:END:
 
 #+ATTR_HTML: :class guia
 | Secciones del libro | Vídeos | Notebook |
@@ -57,6 +66,9 @@ Cuando termine los Notebooks de la lección, haga en papel los [[https://mbujosa
 Cuando termine los Notebooks de la lección, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P01-MatematicasII-print.pdf#ProblemasLeccion2][problemas de la Lección 2]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 ** Lección 3. Multiplicación matricial
+:PROPERTIES:
+:CUSTOM_ID: leccion-3
+:END:
 
 #+ATTR_HTML: :class guia
 | Secciones del libro | Vídeos | Notebook |
@@ -72,6 +84,9 @@ Los tres últimos Notebooks acompañan a los apéndices. No hacen falta para emp
 Cuando termine el Notebook de la Sección 3.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P01-MatematicasII-print.pdf#ProblemasLeccion3][problemas de la Lección 3]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 ** Lección 4. Transformaciones elementales y métodos de eliminación
+:PROPERTIES:
+:CUSTOM_ID: leccion-4
+:END:
 
 #+ATTR_HTML: :class guia
 | Secciones del libro | Vídeos | Notebook |
@@ -86,6 +101,9 @@ Los dos últimos Notebooks acompañan a los apéndices. El de la Sección 4.A se
 Cuando termine el Notebook de la Sección 4.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P02-MatematicasII-print.pdf#ProblemasLeccion4][problemas de la Lección 4]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 * Lección 5: Notebook antiguo
+:PROPERTIES:
+:CUSTOM_ID: leccion-5
+:END:
 
 Este Notebook es anterior a la revisión. Funciona, pero no sigue todavía el orden del libro ni enlaza los vídeos. Se sustituirá.
 
@@ -97,6 +115,9 @@ Este Notebook es anterior a la revisión. Funciona, pero no sigue todavía el or
 Las lecciones siguientes todavía no tienen Notebook.
 
 * Cómo trabajar en su ordenador (recomendado)
+:PROPERTIES:
+:CUSTOM_ID: su-ordenador
+:END:
 
 1. Instale [[https://www.python.org/downloads/][Python]].
 2. Instale Jupyter, NAcAL y los módulos de dibujo que usan dos Notebooks de la Lección 2. En un terminal: =pip install jupyterlab nacal matplotlib plotly=
