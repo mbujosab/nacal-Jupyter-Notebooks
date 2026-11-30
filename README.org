@@ -117,7 +117,7 @@ Este Notebook es anterior a la revisión. Funciona, pero no sigue todavía el or
 :CUSTOM_ID: leccion-6
 :END:
 
-La Lección 6 no tiene todavía Notebooks de sus secciones. Tiene este, con una figura de las transparencias.
+La Lección 6 no tiene todavía Notebooks de sus secciones. Tiene este, con una figura que enlazan las transparencias.
 
 #+ATTR_HTML: :class guia
 | Qué tiene | Notebook |

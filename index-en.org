@@ -117,7 +117,7 @@ This Notebook is older than the revision. It works, but it does not follow the o
 :CUSTOM_ID: leccion-6
 :END:
 
-Lecture 6 does not have Notebooks for its sections yet. It has this one, with a figure from the slides.
+Lecture 6 does not have Notebooks for its sections yet. It has this one, with a figure that the slides link to.
 
 #+ATTR_HTML: :class guia
 | What it has | Notebook |
