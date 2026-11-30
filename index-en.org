@@ -112,6 +112,18 @@ This Notebook is older than the revision. It works, but it does not follow the o
 |---+---|
 | 5. Inverse of a matrix. Rank of a matrix | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.1-Eng.ipynb][Lecc05-Secc5.1-Eng.ipynb]] |
 
+* Lecture 6: 3D figure
+:PROPERTIES:
+:CUSTOM_ID: leccion-6
+:END:
+
+Lecture 6 does not have Notebooks for its sections yet. It has this one, with a figure from the slides.
+
+#+ATTR_HTML: :class guia
+| What it has | Notebook |
+|---+---|
+| A plane and a line through the origin in R^3. The [[file:Eng/Graphics3D-Lecc06-Eng.html][figure]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc06-Eng.ipynb][Open Graphics3D-Lecc06-Eng.ipynb]] |
+
 The following lectures do not have a Notebook yet.
 
 * How to work on your own computer (recommended)
@@ -120,7 +132,7 @@ The following lectures do not have a Notebook yet.
 :END:
 
 1. Install [[https://www.python.org/downloads/][Python]].
-2. Install Jupyter, NAcAL and the drawing modules that two Notebooks of Lecture 2 use. In a terminal: =pip install jupyterlab nacal matplotlib plotly=
+2. Install Jupyter, NAcAL and the drawing modules that some Notebooks use. In a terminal: =pip install jupyterlab nacal matplotlib plotly=
 3. Download the whole [[https://github.com/mbujosab/nacal-Jupyter-Notebooks][repository]], or only the Notebooks you want.
 4. Open a terminal in the folder of the Notebooks and run =jupyter lab=. A browser window will open with the Notebooks.
 

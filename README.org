@@ -112,6 +112,18 @@ Este Notebook es anterior a la revisión. Funciona, pero no sigue todavía el or
 |---+---|
 | 5. Inversa de una matriz. Rango de una matriz | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.1.ipynb][Lecc05-Secc5.1.ipynb]] |
 
+* Lección 6: figura en 3D
+:PROPERTIES:
+:CUSTOM_ID: leccion-6
+:END:
+
+La Lección 6 no tiene todavía Notebooks de sus secciones. Tiene este, con una figura de las transparencias.
+
+#+ATTR_HTML: :class guia
+| Qué tiene | Notebook |
+|---+---|
+| Un plano y una recta de R^3 que pasan por el origen. La [[file:Esp/Graficos3D-Lecc06.html][figura]] se gira en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc06.ipynb][Abrir Graficos3D-Lecc06.ipynb]] |
+
 Las lecciones siguientes todavía no tienen Notebook.
 
 * Cómo trabajar en su ordenador (recomendado)
@@ -120,7 +132,7 @@ Las lecciones siguientes todavía no tienen Notebook.
 :END:
 
 1. Instale [[https://www.python.org/downloads/][Python]].
-2. Instale Jupyter, NAcAL y los módulos de dibujo que usan dos Notebooks de la Lección 2. En un terminal: =pip install jupyterlab nacal matplotlib plotly=
+2. Instale Jupyter, NAcAL y los módulos de dibujo que usan algunos Notebooks. En un terminal: =pip install jupyterlab nacal matplotlib plotly=
 3. Descargue el [[https://github.com/mbujosab/nacal-Jupyter-Notebooks][repositorio]] completo, o solo los Notebooks que quiera.
 4. Abra un terminal en la carpeta de los Notebooks y ejecute =jupyter lab=. Se abrirá una ventana del navegador con los Notebooks.
 
