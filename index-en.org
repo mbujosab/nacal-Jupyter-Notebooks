@@ -57,7 +57,7 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.1][2.1]] Dot product | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.1][2.1]] Dot product | [[https://youtu.be/gcULJkUWARo][1]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.2][2.2]] Matrix times vector | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.3][2.3]] Vector times matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.3-Eng.ipynb][Open Lecc02-Secc2.3-Eng.ipynb]] |
 | Drawing vectors in the plane. It is for the last three problems of the lecture. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/DrawingVectors-Eng.ipynb][Open DrawingVectors-Eng.ipynb]] |
