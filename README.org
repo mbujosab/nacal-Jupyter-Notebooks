@@ -100,17 +100,22 @@ Los dos últimos Notebooks acompañan a los apéndices. El de la Sección 4.A se
 
 Cuando termine el Notebook de la Sección 4.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P02-MatematicasII-print.pdf#ProblemasLeccion4][problemas de la Lección 4]] del material de clase. Use NAcAL para comprobar los cálculos.
 
-* Lección 5: Notebook antiguo
+** Lección 5. Inversa de una matriz. Rango de una matriz
 :PROPERTIES:
 :CUSTOM_ID: leccion-5
 :END:
 
-Este Notebook es anterior a la revisión. Funciona, pero no sigue todavía el orden del libro ni enlaza los vídeos. Se sustituirá.
-
 #+ATTR_HTML: :class guia
-| Lección | Notebook |
-|---+---|
-| 5. Inversa de una matriz. Rango de una matriz | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.1.ipynb][Lecc05-Secc5.1.ipynb]] |
+| Secciones del libro | Vídeos | Notebook |
+|---+---+---|
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.1][5.1]] Matrices invertibles | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.1.ipynb][Abrir Lecc05-Secc5.1.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.2][5.2]] Rango de una matriz. Problemas de la lección | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.2.ipynb][Abrir Lecc05-Secc5.2.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph1][5.A]] Inversa de una matriz triangular (apéndice) | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.A.ipynb][Abrir Lecc05-Secc5.A.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph2][5.B]] Espejo de la inversa de una secuencia de transformaciones (apéndice) | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc05-Secc5.B.ipynb][Abrir Lecc05-Secc5.B.ipynb]] |
+
+Los dos últimos Notebooks acompañan a los apéndices. El de la Sección 5.B completa el de la Sección 4.B y se puede dejar hasta la Lección 17.
+
+Cuando termine el Notebook de la Sección 5.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P02-MatematicasII-print.pdf#ProblemasLeccion5][problemas de la Lección 5]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 * Lección 6: figura en 3D
 :PROPERTIES:

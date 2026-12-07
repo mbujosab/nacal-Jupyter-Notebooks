@@ -100,17 +100,22 @@ The last two Notebooks accompany the appendices. The one for Section 4.A can be 
 
 When you finish the Notebook for Section 4.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion4][problems for Lecture 4]] of the class material. Use NAcAL to check the calculations.
 
-* Lecture 5: old Notebook
+** Lecture 5. Inverse of a matrix. Rank of a matrix
 :PROPERTIES:
 :CUSTOM_ID: leccion-5
 :END:
 
-This Notebook is older than the revision. It works, but it does not follow the order of the book yet and it does not link the videos. It will be replaced.
-
 #+ATTR_HTML: :class guia
-| Lecture | Notebook |
-|---+---|
-| 5. Inverse of a matrix. Rank of a matrix | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.1-Eng.ipynb][Lecc05-Secc5.1-Eng.ipynb]] |
+| Sections of the book | Videos | Notebook |
+|---+---+---|
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.1][5.1]] Invertible matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.1-Eng.ipynb][Open Lecc05-Secc5.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.2][5.2]] Rank of a matrix. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.2-Eng.ipynb][Open Lecc05-Secc5.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph1][5.A]] Inverse of a triangular matrix (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.A-Eng.ipynb][Open Lecc05-Secc5.A-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph2][5.B]] The mirror of the inverse of a sequence of operations (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.B-Eng.ipynb][Open Lecc05-Secc5.B-Eng.ipynb]] |
+
+The last two Notebooks accompany the appendices. The one for Section 5.B completes the one for Section 4.B and can be left until Lecture 17.
+
+When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion5][problems for Lecture 5]] of the class material. Use NAcAL to check the calculations.
 
 * Lecture 6: 3D figure
 :PROPERTIES:
