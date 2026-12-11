@@ -32,7 +32,7 @@ To try code from the book or from the slides there is a [[https://mybinder.org/v
 :CUSTOM_ID: revisadas
 :END:
 
-These Notebooks have been revised against the book, the videos and the class material.
+These Notebooks have been revised against the book, the videos and the class materials.
 
 ** Lecture 1. Vectors and matrices (notation and operations)
 :PROPERTIES:
@@ -47,7 +47,7 @@ These Notebooks have been revised against the book, the videos and the class mat
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.4][1.4]] Matrices | [[https://youtu.be/t40aDUbc1oE][9]] [[https://youtu.be/LTM7l1w0yY4][10]] [[https://youtu.be/MVSR4d0SwNc][11]] [[https://youtu.be/OqIOSLtdpyo][12]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.4-Eng.ipynb][Open Lecc01-Secc1.4-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.5][1.5]] Sum of matrices and product of matrices by scalars @@html:<br/>@@ [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.6][1.6]] Extension of the matrix notation and the rewriting rules | [[https://youtu.be/dgQOm-e1StY][13]] [[https://youtu.be/qB6fE-WuoAU][14]] [[https://youtu.be/k-xW1ubd06Y][15]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.5-Eng.ipynb][Open Lecc01-Secc1.5-Eng.ipynb]] |
 
-When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion1][problems for Lecture 1]] of the class material. Use NAcAL to check the calculations.
+When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion1][problems for Lecture 1]] of the class materials. Use NAcAL to check the calculations.
 
 ** Lecture 2. Linear combinations
 :PROPERTIES:
@@ -63,7 +63,7 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 | Drawing vectors in the plane. It is for the last three problems of the lecture. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/DrawingVectors-Eng.ipynb][Open DrawingVectors-Eng.ipynb]] |
 | 3D graphics of the slides for the lecture. The [[file:Eng/Graphics3D-Lecc02-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc02-Eng.ipynb][Open Graphics3D-Lecc02-Eng.ipynb]] |
 
-When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion2][problems for Lecture 2]] of the class material. Use NAcAL to check the calculations.
+When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion2][problems for Lecture 2]] of the class materials. Use NAcAL to check the calculations.
 
 ** Lecture 3. Matrix multiplication
 :PROPERTIES:
@@ -81,7 +81,7 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 
 The last three Notebooks accompany the appendices. They are not needed to start Lecture 4.
 
-When you finish the Notebook for Section 3.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion3][problems for Lecture 3]] of the class material. Use NAcAL to check the calculations.
+When you finish the Notebook for Section 3.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion3][problems for Lecture 3]] of the class materials. Use NAcAL to check the calculations.
 
 ** Lecture 4. Elementary operations and elimination methods
 :PROPERTIES:
@@ -98,7 +98,7 @@ When you finish the Notebook for Section 3.2, do on paper the [[https://mbujosab
 
 The last two Notebooks accompany the appendices. The one for Section 4.A can be left until Section 5.2. The one for Section 4.B can be left until Lecture 17.
 
-When you finish the Notebook for Section 4.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion4][problems for Lecture 4]] of the class material. Use NAcAL to check the calculations.
+When you finish the Notebook for Section 4.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion4][problems for Lecture 4]] of the class materials. Use NAcAL to check the calculations.
 
 ** Lecture 5. Inverse of a matrix. Rank of a matrix
 :PROPERTIES:
@@ -115,7 +115,7 @@ When you finish the Notebook for Section 4.2, do on paper the [[https://mbujosab
 
 The last two Notebooks accompany the appendices. The one for Section 5.B completes the one for Section 4.B and can be left until Lecture 17.
 
-When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion5][problems for Lecture 5]] of the class material. Use NAcAL to check the calculations.
+When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion5][problems for Lecture 5]] of the class materials. Use NAcAL to check the calculations.
 
 * Lecture 6: 3D figure
 :PROPERTIES:
