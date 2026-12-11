@@ -129,6 +129,18 @@ Lecture 6 does not have Notebooks for its sections yet. It has this one, with a 
 |---+---|
 | A plane and a line through the origin in R^3. The [[file:Eng/Graphics3D-Lecc06-Eng.html][figure]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc06-Eng.ipynb][Open Graphics3D-Lecc06-Eng.ipynb]] |
 
+* Lecture 7: 3D figures
+:PROPERTIES:
+:CUSTOM_ID: leccion-7
+:END:
+
+Lecture 7 does not have Notebooks for its sections yet. It has this one, with the figures that the slides link to.
+
+#+ATTR_HTML: :class guia
+| What it has | Notebook |
+|---+---|
+| The solutions of two systems of four equations in three unknowns: the line of the null space and the parallel line of a nonhomogeneous system, and the planes of the equations that meet in them. The [[file:Eng/Graphics3D-Lecc07-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc07-Eng.ipynb][Open Graphics3D-Lecc07-Eng.ipynb]] |
+
 The following lectures do not have a Notebook yet.
 
 * How to work on your own computer (recommended)

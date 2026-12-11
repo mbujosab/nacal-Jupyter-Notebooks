@@ -129,6 +129,18 @@ La Lección 6 no tiene todavía Notebooks de sus secciones. Tiene este, con una 
 |---+---|
 | Un plano y una recta de R^3 que pasan por el origen. La [[file:Esp/Graficos3D-Lecc06.html][figura]] se gira en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc06.ipynb][Abrir Graficos3D-Lecc06.ipynb]] |
 
+* Lección 7: figuras en 3D
+:PROPERTIES:
+:CUSTOM_ID: leccion-7
+:END:
+
+La Lección 7 no tiene todavía Notebooks de sus secciones. Tiene este, con las figuras que enlazan las transparencias.
+
+#+ATTR_HTML: :class guia
+| Qué tiene | Notebook |
+|---+---|
+| Las soluciones de dos sistemas de cuatro ecuaciones con tres incógnitas: la recta del espacio nulo y la recta paralela de un sistema no homogéneo, y los planos de las ecuaciones que se cortan en ellas. Las [[file:Esp/Graficos3D-Lecc07.html][figuras]] se giran en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc07.ipynb][Abrir Graficos3D-Lecc07.ipynb]] |
+
 Las lecciones siguientes todavía no tienen Notebook.
 
 * Cómo trabajar en su ordenador (recomendado)
