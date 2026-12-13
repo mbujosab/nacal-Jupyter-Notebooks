@@ -117,17 +117,23 @@ Los dos últimos Notebooks acompañan a los apéndices. El de la Sección 5.B co
 
 Cuando termine el Notebook de la Sección 5.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P02-MatematicasII-print.pdf#ProblemasLeccion5][problemas de la Lección 5]] del material de clase. Use NAcAL para comprobar los cálculos.
 
-* Lección 6: figura en 3D
+** Lección 6. Espacios vectoriales y funciones lineales
 :PROPERTIES:
 :CUSTOM_ID: leccion-6
 :END:
 
-La Lección 6 no tiene todavía Notebooks de sus secciones. Tiene este, con una figura que enlazan las transparencias.
-
 #+ATTR_HTML: :class guia
-| Qué tiene | Notebook |
-|---+---|
-| Un plano y una recta de R^3 que pasan por el origen. La [[file:Esp/Graficos3D-Lecc06.html][figura]] se gira en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc06.ipynb][Abrir Graficos3D-Lecc06.ipynb]] |
+| Secciones del libro | Vídeos | Notebook |
+|---+---+---|
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.1][6.1]] Espacios vectoriales | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc06-Secc6.1.ipynb][Abrir Lecc06-Secc6.1.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.2][6.2]] Funciones lineales | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc06-Secc6.2.ipynb][Abrir Lecc06-Secc6.2.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.3][6.3]] Subespacios. Problemas de la lección | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc06-Secc6.3.ipynb][Abrir Lecc06-Secc6.3.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.4][6.4]] Generalizaciones (opcional) | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc06-Secc6.4.ipynb][Abrir Lecc06-Secc6.4.ipynb]] |
+| Un plano y una recta de R^3 que pasan por el origen. La [[file:Esp/Graficos3D-Lecc06.html][figura]] se gira en el navegador. En el Notebook se pueden cambiar los datos. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc06.ipynb][Abrir Graficos3D-Lecc06.ipynb]] |
+
+Para las lecciones 7 y 8 bastan el Notebook de la sección 6.1, el de la sección 6.3 y el primer apartado del de la sección 6.2. El de la sección 6.4 se puede dejar para más adelante.
+
+Cuando termine el Notebook de la sección 6.3, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P03-MatematicasII-print.pdf#ProblemasLeccion6][problemas de la lección 6]] del material de clase.
 
 * Lección 7: figuras en 3D
 :PROPERTIES:
