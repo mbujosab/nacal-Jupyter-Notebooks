@@ -133,7 +133,7 @@ When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab
 
 For Lectures 7 and 8, the Notebooks for Sections 6.1 and 6.2 are enough. The ones for Sections 6.3 and 6.4 can be left for later.
 
-When you finish the Notebook for Section 6.3, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P03-MatematicasII-printENG.pdf#ProblemasLeccion6][problems for Lecture 6]] of the class materials.
+When you finish the Notebook for Section 6.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P03-MatematicasII-printENG.pdf#ProblemasLeccion6][problems for Lecture 6]] of the class materials.
 
 * Lecture 7: 3D figures
 :PROPERTIES:
