@@ -21,7 +21,7 @@
 
 [[file:index.html][Versión en español]]
 
-Each Notebook is a study guide for one section of the [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf][book]]. It tells you which video to watch and what to read, and it proposes exercises to do on the computer with the Python module [[https://mbujosab.github.io/nacallib/][NAcAL]]. NAcAL uses the same notation as the book and the lectures. The book is in Spanish.
+Each Notebook is a study guide for one section of the [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf][book]]. It tells you which video to watch and what to read, and it proposes exercises to do on the computer with the Python module [[https://mbujosab.github.io/nacallib/][NAcAL]]. NAcAL uses the same notation as the book and the lectures.
 
 The links in the tables open each Notebook in the browser with MyBinder. Nothing needs to be installed. MyBinder is a free service: it takes a moment to start and it sometimes fails. Further down you can read how to work on your own computer.
 
@@ -42,10 +42,10 @@ These Notebooks have been revised against the book, the videos and the class mat
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.1][1.1]] Vectors | [[https://youtu.be/9Je758iM6Dc][1]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.1-Eng.ipynb][Open Lecc01-Secc1.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.2][1.2]] Sums of vectors and products of vectors by scalars @@html:<br/>@@ [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.3][1.3]] Vectors as data | [[https://youtu.be/k-eMu1gxLRE][2]] [[https://youtu.be/yrwrxVB9uto][3]] [[https://youtu.be/SHu1-X0MWk0][4]] [[https://youtu.be/gAWXJVMWO7M][5]] [[https://youtu.be/WudpCJUYBiA][6]] [[https://youtu.be/cNfCZMC8QcM][7]] [[https://youtu.be/C2QvSW4yX-Y][8]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.2-Eng.ipynb][Open Lecc01-Secc1.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.4][1.4]] Matrices | [[https://youtu.be/t40aDUbc1oE][9]] [[https://youtu.be/LTM7l1w0yY4][10]] [[https://youtu.be/MVSR4d0SwNc][11]] [[https://youtu.be/OqIOSLtdpyo][12]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.4-Eng.ipynb][Open Lecc01-Secc1.4-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.5][1.5]] Sum of matrices and product of matrices by scalars @@html:<br/>@@ [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.1.6][1.6]] Extension of the matrix notation and the rewriting rules | [[https://youtu.be/dgQOm-e1StY][13]] [[https://youtu.be/qB6fE-WuoAU][14]] [[https://youtu.be/k-xW1ubd06Y][15]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.5-Eng.ipynb][Open Lecc01-Secc1.5-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.1][1.1]] Vectors | [[https://youtu.be/9Je758iM6Dc][1]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.1-Eng.ipynb][Open Lecc01-Secc1.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.2][1.2]] Sums of vectors and products of vectors by scalars @@html:<br/>@@ [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.3][1.3]] Vectors as data | [[https://youtu.be/k-eMu1gxLRE][2]] [[https://youtu.be/yrwrxVB9uto][3]] [[https://youtu.be/SHu1-X0MWk0][4]] [[https://youtu.be/gAWXJVMWO7M][5]] [[https://youtu.be/WudpCJUYBiA][6]] [[https://youtu.be/cNfCZMC8QcM][7]] [[https://youtu.be/C2QvSW4yX-Y][8]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.2-Eng.ipynb][Open Lecc01-Secc1.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.4][1.4]] Matrices | [[https://youtu.be/t40aDUbc1oE][9]] [[https://youtu.be/LTM7l1w0yY4][10]] [[https://youtu.be/MVSR4d0SwNc][11]] [[https://youtu.be/OqIOSLtdpyo][12]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.4-Eng.ipynb][Open Lecc01-Secc1.4-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.5][1.5]] Sum of matrices and product of matrices by scalars @@html:<br/>@@ [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.1.6][1.6]] Extension of the matrix notation and the rewriting rules | [[https://youtu.be/dgQOm-e1StY][13]] [[https://youtu.be/qB6fE-WuoAU][14]] [[https://youtu.be/k-xW1ubd06Y][15]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc01-Secc1.5-Eng.ipynb][Open Lecc01-Secc1.5-Eng.ipynb]] |
 
 When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P01-MatematicasII-printENG.pdf#ProblemasLeccion1][problems for Lecture 1]] of the class materials. Use NAcAL to check the calculations.
 
@@ -57,9 +57,9 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.1][2.1]] Dot product | [[https://youtu.be/gcULJkUWARo][1]] [[https://youtu.be/E8wsvGDd7ew][2]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] [[https://youtu.be/T81VVs6soM8][4]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.3][2.3]] Vector times matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.3-Eng.ipynb][Open Lecc02-Secc2.3-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.1][2.1]] Dot product | [[https://youtu.be/gcULJkUWARo][1]] [[https://youtu.be/E8wsvGDd7ew][2]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] [[https://youtu.be/T81VVs6soM8][4]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.3][2.3]] Vector times matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.3-Eng.ipynb][Open Lecc02-Secc2.3-Eng.ipynb]] |
 | Drawing vectors in the plane. It is for the last three problems of the lecture. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/DrawingVectors-Eng.ipynb][Open DrawingVectors-Eng.ipynb]] |
 | 3D graphics of the slides for the lecture. The [[file:Eng/Graphics3D-Lecc02-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc02-Eng.ipynb][Open Graphics3D-Lecc02-Eng.ipynb]] |
 
@@ -73,11 +73,11 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.3.1][3.1]] Product of matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.1-Eng.ipynb][Open Lecc03-Secc3.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.3.2][3.2]] New rewriting rules. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.2-Eng.ipynb][Open Lecc03-Secc3.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph2.3.Alph1][3.A]] Products of triangular matrices (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.A-Eng.ipynb][Open Lecc03-Secc3.A-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph2.3.Alph2][3.B]] and [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph2.3.Alph3][3.C]] Submatrices and the product as a sum of products of submatrices (appendices) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.B-Eng.ipynb][Open Lecc03-Secc3.B-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph2.3.Alph4][3.D]] and [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph2.3.Alph6][3.F]] Trace and powers of a matrix (appendices) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.D-Eng.ipynb][Open Lecc03-Secc3.D-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.3.1][3.1]] Product of matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.1-Eng.ipynb][Open Lecc03-Secc3.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.3.2][3.2]] New rewriting rules. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.2-Eng.ipynb][Open Lecc03-Secc3.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.b.3.A][3.A]] Products of triangular matrices (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.A-Eng.ipynb][Open Lecc03-Secc3.A-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.b.3.B][3.B]] and [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.b.3.C][3.C]] Submatrices and the product as a sum of products of submatrices (appendices) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.B-Eng.ipynb][Open Lecc03-Secc3.B-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.b.3.D][3.D]] and [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.b.3.F][3.F]] Trace and powers of a matrix (appendices) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc03-Secc3.D-Eng.ipynb][Open Lecc03-Secc3.D-Eng.ipynb]] |
 
 The last three Notebooks accompany the appendices. They are not needed to start Lecture 4.
 
@@ -91,10 +91,10 @@ When you finish the Notebook for Section 3.2, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.4.1][4.1]] Elementary operations and elementary matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.1-Eng.ipynb][Open Lecc04-Secc4.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.4.2][4.2]] Column elimination. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.2-Eng.ipynb][Open Lecc04-Secc4.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph3.4.Alph1][4.A]] Elementary row operations (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.A-Eng.ipynb][Open Lecc04-Secc4.A-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph3.4.Alph2][4.B]] The mirror of an elementary operation (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.B-Eng.ipynb][Open Lecc04-Secc4.B-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.4.1][4.1]] Elementary operations and elementary matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.1-Eng.ipynb][Open Lecc04-Secc4.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.4.2][4.2]] Column elimination. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.2-Eng.ipynb][Open Lecc04-Secc4.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.c.4.A][4.A]] Elementary row operations (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.A-Eng.ipynb][Open Lecc04-Secc4.A-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.c.4.B][4.B]] The mirror of an elementary operation (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc04-Secc4.B-Eng.ipynb][Open Lecc04-Secc4.B-Eng.ipynb]] |
 
 The last two Notebooks accompany the appendices. The one for Section 4.A can be left until Section 5.2. The one for Section 4.B can be left until Lecture 17.
 
@@ -108,10 +108,10 @@ When you finish the Notebook for Section 4.2, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.1][5.1]] Invertible matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.1-Eng.ipynb][Open Lecc05-Secc5.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.5.2][5.2]] Rank of a matrix. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.2-Eng.ipynb][Open Lecc05-Secc5.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph1][5.A]] Inverse of a triangular matrix (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.A-Eng.ipynb][Open Lecc05-Secc5.A-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.alph4.5.Alph2][5.B]] The mirror of the inverse of a sequence of operations (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.B-Eng.ipynb][Open Lecc05-Secc5.B-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.5.1][5.1]] Invertible matrices | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.1-Eng.ipynb][Open Lecc05-Secc5.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.5.2][5.2]] Rank of a matrix. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.2-Eng.ipynb][Open Lecc05-Secc5.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.d.5.A][5.A]] Inverse of a triangular matrix (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.A-Eng.ipynb][Open Lecc05-Secc5.A-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.d.5.B][5.B]] The mirror of the inverse of a sequence of operations (appendix) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc05-Secc5.B-Eng.ipynb][Open Lecc05-Secc5.B-Eng.ipynb]] |
 
 The last two Notebooks accompany the appendices. The one for Section 5.B completes the one for Section 4.B and can be left until Lecture 17.
 
@@ -125,10 +125,10 @@ When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab
 #+ATTR_HTML: :class guia
 | Sections of the book | Videos | Notebook |
 |---+---+---|
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.1][6.1]] Vector spaces | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.1-Eng.ipynb][Open Lecc06-Secc6.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.2][6.2]] Subspaces. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.2-Eng.ipynb][Open Lecc06-Secc6.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.3][6.3]] Linear functions (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.3-Eng.ipynb][Open Lecc06-Secc6.3-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.4][6.4]] Generalizations (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.4-Eng.ipynb][Open Lecc06-Secc6.4-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.6.1][6.1]] Vector spaces | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.1-Eng.ipynb][Open Lecc06-Secc6.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.6.2][6.2]] Subspaces. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.2-Eng.ipynb][Open Lecc06-Secc6.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.6.3][6.3]] Linear functions (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.3-Eng.ipynb][Open Lecc06-Secc6.3-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.6.4][6.4]] Generalizations (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.4-Eng.ipynb][Open Lecc06-Secc6.4-Eng.ipynb]] |
 | A plane and a line through the origin in R^3. The [[file:Eng/Graphics3D-Lecc06-Eng.html][figure]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc06-Eng.ipynb][Open Graphics3D-Lecc06-Eng.ipynb]] |
 
 For Lectures 7 and 8, the Notebooks for Sections 6.1 and 6.2 are enough. The ones for Sections 6.3 and 6.4 can be left for later.
