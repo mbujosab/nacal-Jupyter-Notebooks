@@ -58,7 +58,7 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 | Sections of the book | Videos | Notebook |
 |---+---+---|
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.1][2.1]] Dot product | [[https://youtu.be/gcULJkUWARo][1]] [[https://youtu.be/E8wsvGDd7ew][2]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] [[https://youtu.be/T81VVs6soM8][4]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.2.3][2.3]] Vector times matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.3-Eng.ipynb][Open Lecc02-Secc2.3-Eng.ipynb]] |
 | Drawing vectors in the plane. It is for the last three problems of the lecture. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/DrawingVectors-Eng.ipynb][Open DrawingVectors-Eng.ipynb]] |
 | 3D graphics of the slides for the lecture. The [[file:Eng/Graphics3D-Lecc02-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc02-Eng.ipynb][Open Graphics3D-Lecc02-Eng.ipynb]] |
@@ -117,7 +117,7 @@ The last two Notebooks accompany the appendices. The one for Section 5.B complet
 
 When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P02-MatematicasII-printENG.pdf#ProblemasLeccion5][problems for Lecture 5]] of the class materials. Use NAcAL to check the calculations.
 
-** Lecture 6. Vector spaces and linear functions
+** Lecture 6. Vector spaces and subspaces
 :PROPERTIES:
 :CUSTOM_ID: leccion-6
 :END:
@@ -126,12 +126,12 @@ When you finish the Notebook for Section 5.2, do on paper the [[https://mbujosab
 | Sections of the book | Videos | Notebook |
 |---+---+---|
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.1][6.1]] Vector spaces | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.1-Eng.ipynb][Open Lecc06-Secc6.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.2][6.2]] Linear functions | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.2-Eng.ipynb][Open Lecc06-Secc6.2-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.3][6.3]] Subspaces. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.3-Eng.ipynb][Open Lecc06-Secc6.3-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.2][6.2]] Subspaces. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.2-Eng.ipynb][Open Lecc06-Secc6.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.3][6.3]] Linear functions (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.3-Eng.ipynb][Open Lecc06-Secc6.3-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.6.4][6.4]] Generalizations (optional) | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc06-Secc6.4-Eng.ipynb][Open Lecc06-Secc6.4-Eng.ipynb]] |
 | A plane and a line through the origin in R^3. The [[file:Eng/Graphics3D-Lecc06-Eng.html][figure]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc06-Eng.ipynb][Open Graphics3D-Lecc06-Eng.ipynb]] |
 
-For Lectures 7 and 8, the Notebook for Section 6.1, the one for Section 6.3 and the first part of the one for Section 6.2 are enough. The one for Section 6.4 can be left for later.
+For Lectures 7 and 8, the Notebooks for Sections 6.1 and 6.2 are enough. The ones for Sections 6.3 and 6.4 can be left for later.
 
 When you finish the Notebook for Section 6.3, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P03-MatematicasII-printENG.pdf#ProblemasLeccion6][problems for Lecture 6]] of the class materials.
 
