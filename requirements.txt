@@ -1,4 +1,4 @@
-nacal
+nacal>=0.5.19
 numpy
 matplotlib
 plotly
