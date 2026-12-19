@@ -135,17 +135,19 @@ Para las lecciones 7 y 8 bastan los Notebooks de las secciones 6.1 y 6.2. Los de
 
 Cuando termine el Notebook de la sección 6.2, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P03-MatematicasII-print.pdf#ProblemasLeccion6][problemas de la lección 6]] del material de clase.
 
-* Lección 7: figuras en 3D
+** Lección 7. Resolviendo *Ax* = *0*
 :PROPERTIES:
 :CUSTOM_ID: leccion-7
 :END:
 
-La Lección 7 no tiene todavía Notebooks de sus secciones. Tiene este, con las figuras que enlazan las transparencias.
-
 #+ATTR_HTML: :class guia
-| Qué tiene | Notebook |
-|---+---|
-| Las soluciones de dos sistemas de cuatro ecuaciones con tres incógnitas: la recta del espacio nulo y la recta paralela de un sistema no homogéneo, y los planos de las ecuaciones que se cortan en ellas. Las [[file:Esp/Graficos3D-Lecc07.html][figuras]] se giran en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc07.ipynb][Abrir Graficos3D-Lecc07.ipynb]] |
+| Secciones del libro | Vídeos | Notebook |
+|---+---+---|
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.7.1][7.1]], [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.7.2][7.2]] y [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.7.3][7.3]] Sistemas de ecuaciones lineales, sistemas homogéneos y espacio nulo de una matriz | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc07-Secc7.1.ipynb][Abrir Lecc07-Secc7.1.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro.pdf#section.7.4][7.4]] Resolución de un sistema homogéneo por eliminación. Problemas de la lección | todavía no hay | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Lecc07-Secc7.4.ipynb][Abrir Lecc07-Secc7.4.ipynb]] |
+| Las soluciones de dos sistemas de cuatro ecuaciones con tres incógnitas: la recta del espacio nulo y la recta paralela de un sistema no homogéneo, y los planos de las ecuaciones que se cortan en ellas. Las [[file:Esp/Graficos3D-Lecc07.html][figuras]] se giran en el navegador. En el Notebook se pueden cambiar los datos. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc07.ipynb][Abrir Graficos3D-Lecc07.ipynb]] |
+
+Cuando termine el Notebook de la sección 7.4, haga en papel los [[https://mbujosab.github.io/MatematicasII/Esp/Transparencias_y_ejercicios/P03-MatematicasII-print.pdf#ProblemasLeccion7][problemas de la lección 7]] del material de clase. Use NAcAL para comprobar los cálculos.
 
 * Lección 8: figuras en 3D
 :PROPERTIES:

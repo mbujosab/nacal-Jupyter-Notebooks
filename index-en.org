@@ -58,7 +58,7 @@ When you finish the Notebooks of the lecture, do on paper the [[https://mbujosab
 | Sections of the book | Videos | Notebook |
 |---+---+---|
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.1][2.1]] Dot product | [[https://youtu.be/gcULJkUWARo][1]] [[https://youtu.be/E8wsvGDd7ew][2]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.1-Eng.ipynb][Open Lecc02-Secc2.1-Eng.ipynb]] |
-| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] [[https://youtu.be/T81VVs6soM8][4]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.2][2.2]] Matrix times vector | [[https://youtu.be/uE6J6nSSqBc][3]] [[https://youtu.be/T81VVs6soM8][4]] [[https://youtu.be/An-S6JNwAzc][5]] | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.2-Eng.ipynb][Open Lecc02-Secc2.2-Eng.ipynb]] |
 | [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.2.3][2.3]] Vector times matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc02-Secc2.3-Eng.ipynb][Open Lecc02-Secc2.3-Eng.ipynb]] |
 | Drawing vectors in the plane. It is for the last three problems of the lecture. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/DrawingVectors-Eng.ipynb][Open DrawingVectors-Eng.ipynb]] |
 | 3D graphics of the slides for the lecture. The [[file:Eng/Graphics3D-Lecc02-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc02-Eng.ipynb][Open Graphics3D-Lecc02-Eng.ipynb]] |
@@ -135,17 +135,19 @@ For Lectures 7 and 8, the Notebooks for Sections 6.1 and 6.2 are enough. The one
 
 When you finish the Notebook for Section 6.2, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P03-MatematicasII-printENG.pdf#ProblemasLeccion6][problems for Lecture 6]] of the class materials.
 
-* Lecture 7: 3D figures
+** Lecture 7. Solving *Ax* = *0*
 :PROPERTIES:
 :CUSTOM_ID: leccion-7
 :END:
 
-Lecture 7 does not have Notebooks for its sections yet. It has this one, with the figures that the slides link to.
-
 #+ATTR_HTML: :class guia
-| What it has | Notebook |
-|---+---|
-| The solutions of two systems of four equations in three unknowns: the line of the null space and the parallel line of a nonhomogeneous system, and the planes of the equations that meet in them. The [[file:Eng/Graphics3D-Lecc07-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc07-Eng.ipynb][Open Graphics3D-Lecc07-Eng.ipynb]] |
+| Sections of the book | Videos | Notebook |
+|---+---+---|
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.7.1][7.1]], [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.7.2][7.2]] and [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.7.3][7.3]] Systems of linear equations, homogeneous systems and null space of a matrix | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc07-Secc7.1-Eng.ipynb][Open Lecc07-Secc7.1-Eng.ipynb]] |
+| [[https://mbujosab.github.io/CursoDeAlgebraLineal/libro-en.pdf#section.7.4][7.4]] Solving a homogeneous system by elimination. Problems of the lecture | none yet | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Lecc07-Secc7.4-Eng.ipynb][Open Lecc07-Secc7.4-Eng.ipynb]] |
+| The solutions of two systems of four equations in three unknowns: the line of the null space and the parallel line of a nonhomogeneous system, and the planes of the equations that meet in them. The [[file:Eng/Graphics3D-Lecc07-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc07-Eng.ipynb][Open Graphics3D-Lecc07-Eng.ipynb]] |
+
+When you finish the Notebook for Section 7.4, do on paper the [[https://mbujosab.github.io/MatematicasII/Eng/Slides_and_exercises/P03-MatematicasII-printENG.pdf#ProblemasLeccion7][problems for Lecture 7]] of the class materials. Use NAcAL to check the calculations.
 
 * Lecture 8: 3D figures
 :PROPERTIES:
