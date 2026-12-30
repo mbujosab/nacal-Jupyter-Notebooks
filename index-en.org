@@ -161,6 +161,20 @@ Lecture 8 does not have Notebooks for its sections yet. It has this one, with th
 |---+---|
 | The column space of a matrix of order 3 by 2: a plane through the origin. The system *Ax* = *b* has a solution if and only if *b* is in that plane. The [[file:Eng/Graphics3D-Lecc08-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc08-Eng.ipynb][Open Graphics3D-Lecc08-Eng.ipynb]] |
 
+Lectures 9 to 11 do not have a Notebook yet.
+
+* Lecture 12: 3D figures
+:PROPERTIES:
+:CUSTOM_ID: leccion-12
+:END:
+
+Lecture 12 does not have Notebooks for its sections yet. It has this one, with the figures that the slides link to.
+
+#+ATTR_HTML: :class guia
+| What it has | Notebook |
+|---+---|
+| A line and a plane given by their parametric equations, and the parallel line and plane through the origin. If the particular solution is changed, the set does not change. The [[file:Eng/Graphics3D-Lecc12-Eng.html][figures]] can be rotated in the browser. In the Notebook you can change the data. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Eng/Graphics3D-Lecc12-Eng.ipynb][Open Graphics3D-Lecc12-Eng.ipynb]] |
+
 The following lectures do not have a Notebook yet.
 
 * How to work on your own computer (recommended)

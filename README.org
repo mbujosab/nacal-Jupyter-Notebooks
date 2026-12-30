@@ -161,6 +161,20 @@ La Lección 8 no tiene todavía Notebooks de sus secciones. Tiene este, con las 
 |---+---|
 | El espacio columna de una matriz de orden 3 por 2: un plano que pasa por el origen. El sistema *Ax* = *b* tiene solución si y solo si *b* está en ese plano. Las [[file:Esp/Graficos3D-Lecc08.html][figuras]] se giran en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc08.ipynb][Abrir Graficos3D-Lecc08.ipynb]] |
 
+Las lecciones 9 a 11 todavía no tienen Notebook.
+
+* Lección 12: figuras en 3D
+:PROPERTIES:
+:CUSTOM_ID: leccion-12
+:END:
+
+La Lección 12 no tiene todavía Notebooks de sus secciones. Tiene este, con las figuras que enlazan las transparencias.
+
+#+ATTR_HTML: :class guia
+| Qué tiene | Notebook |
+|---+---|
+| Una recta y un plano dados por sus ecuaciones paramétricas, y la recta y el plano paralelos que pasan por el origen. Si se cambia la solución particular, el conjunto no cambia. Las [[file:Esp/Graficos3D-Lecc12.html][figuras]] se giran en el navegador. En el Notebook se pueden cambiar los datos. | [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master?urlpath=lab/tree/Esp/Graficos3D-Lecc12.ipynb][Abrir Graficos3D-Lecc12.ipynb]] |
+
 Las lecciones siguientes todavía no tienen Notebook.
 
 * Cómo trabajar en su ordenador (recomendado)
